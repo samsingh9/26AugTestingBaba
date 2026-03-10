@@ -11,5 +11,6 @@ public class TestDemo {
 	public void openUrl()
 	{
 		WebDriver driver = new ChromeDriver();
+		driver.get("https://testingbaba.com/old");
 	}
 }
